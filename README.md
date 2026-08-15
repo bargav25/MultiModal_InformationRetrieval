@@ -1,4 +1,5 @@
 
+
 # MIR Challenge Track 1
 
 This repository combines solutions of two separate tasks of the MIR Challenge Track 1.
@@ -59,7 +60,7 @@ pip install -r requirements.txt
 
 ### How to Run
 ```
-cd Task1_MMDocIR/src
+cd Task1_MMDocIR
 mkdir model_cache
 cd src
 ./run.sh
